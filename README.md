@@ -1,6 +1,6 @@
 <!-- Profile Header with Animated Typing -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=700&size=35&pause=1000&color=1FC3FF&center=true&vCenter=true&width=800&lines=Hey+there%2C+I'm+Vincent+Otieno+👋;Full+Stack+Developer+%7C+MERN+Stack+Specialist;Building+Scalable+Web+Applications+🚀;Transforming+Ideas+into+Digital+Solutions+💡;Welcome+to+my+GitHub+Universe!+🌟" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=700&size=35&pause=1000&color=1FC3FF&center=true&vCenter=true&width=900&lines=Hey+there,+I'm+Vincent+Otieno+👋;Full+Stack+Developer+%7C+MERN+Stack+Specialist;Building+Scalable+Web+Applications+🚀;Revolutionizing+Matatu+Payments+in+Kenya+🇰🇪;MongoDB+•+Express+•+React+•+Node.js;Turning+Ideas+into+Digital+Solutions+💡;Welcome+to+my+GitHub+Universe!+✨" alt="Typing Animation" />
 </p>
 
 <p align="center">
